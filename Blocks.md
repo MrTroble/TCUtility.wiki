@@ -28,7 +28,7 @@ You will need one or more json files for this. Several entries can be made in on
 * "lightValue" is the light value of the block (says if the block should emits light). Can be present. Available numbers between 0 and 15.
 * "fullblock" says if the block should be a full block or not. Can be present. Default value true.
 * "slipperness" set the slipperness of the block. Can be present. Default value 0.0
-* "hitbox" set the hitbox of the block. Can be present. Affects [these blocks](https://github.com/MrTroble/TCUtility/wiki/Hitbox). Default value is a full block.
+* "hitbox" set the hitbox of the block. Can be present. Affects [these blocks](https://github.com/MrTroble/TCUtility/wiki/Hitbox). Default value is a full block. Must contain 6 numbers.
 * "states" is a list with all the [block types](https://github.com/MrTroble/TCUtility/wiki/BlockTypes) which should registered for the given name. Must be present. Can include one or more entries.
 
 # Example
