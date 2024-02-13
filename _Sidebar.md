@@ -7,6 +7,7 @@
 
 # Block
 ### [Create Blocks](https://github.com/MrTroble/TCUtility/wiki/Blocks)
+* [Block types](https://github.com/MrTroble/TCUtility/wiki/BlockTypes)
 * [Materials](https://github.com/MrTroble/TCUtility/wiki/Block-Materials)
 * [Sound types](https://github.com/MrTroble/TCUtility/wiki/SoundTypes)
-* [Block types](https://github.com/MrTroble/TCUtility/wiki/BlockTypes)
++ [Hitbox](https://github.com/MrTroble/TCUtility/wiki/Hitbox)
