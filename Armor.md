@@ -1,5 +1,5 @@
 # General
-With the armordefinitions it is possible to add your own armor with stats.
+With the armor definitions it is possible to add your own armor with stats. Therefor you need to add the _"armordefinitions"_ folder.
 
 You will need one or more json files for this. Several entries can be made in one json file or it can be structured in several files. This is up to you. The file(s) can be named as you wish.
 
