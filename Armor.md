@@ -19,7 +19,7 @@ You will need one or more json files for this. Several entries can be made in on
 * "durability" is the durability of the armor. Can be present. Default value: 1000
 * "enchantability" is the maximum enchantability of the armor. Can be present. Default value: 30
 * "toughness" is the toughness of the armor. Can be present. Default value: 0.0
-* "slots" is a list with the armor parts which should be registered. Must be present. Can include: "head", "chest", "legs" and "feet". You need to include all, if you want a full armor set.
+* "slots" is a list with the armor parts which should be registered. Must be present. Can include [this](https://github.com/MrTroble/TCUtility/wiki/Armor-Slots). You need to include all, if you want a full armor set.
 
 # Example
 
