@@ -56,7 +56,7 @@ You will need one or more json files for this. Several entries can be made in on
 
 # Further
 In addition to the registration, you must now create
-* blockstates
+* [blockstates](https://github.com/MrTroble/TCUtility/wiki/Blockstates)
 * block model,
 * item model (can be included in block model),
 * block textures,
