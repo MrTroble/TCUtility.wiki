@@ -2,7 +2,7 @@
 ### [Home](https://github.com/MrTroble/TCUtility/wiki)
 
 # Armor
-### [Armor definition](https://github.com/MrTroble/TCUtility/wiki/Armordefinitions)
+### [Create Armor](https://github.com/MrTroble/TCUtility/wiki/Armor)
 
 # Block
-### [Block definiton](https://github.com/MrTroble/TCUtility/wiki/Blockdefinitions)
+### [Create Blocks](https://github.com/MrTroble/TCUtility/wiki/Blocks)
