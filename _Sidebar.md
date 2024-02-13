@@ -1,8 +1,8 @@
 # Wiki
-[Home](https://github.com/MrTroble/TCUtility/wiki)
+### [Home](https://github.com/MrTroble/TCUtility/wiki)
 
 # Armor
-[Armor definition](https://github.com/MrTroble/TCUtility/wiki/Armordefinitions)
+### [Armor definition](https://github.com/MrTroble/TCUtility/wiki/Armordefinitions)
 
 # Block
-[Block definiton](https://github.com/MrTroble/TCUtility/wiki/Blockdefinitions)
+### [Block definiton](https://github.com/MrTroble/TCUtility/wiki/Blockdefinitions)
