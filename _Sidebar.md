@@ -11,3 +11,5 @@
 * [Materials](https://github.com/MrTroble/TCUtility/wiki/Block-Materials)
 * [Sound types](https://github.com/MrTroble/TCUtility/wiki/SoundTypes)
 * [Hitbox](https://github.com/MrTroble/TCUtility/wiki/Hitbox)
+
+* [Blockstates](https://github.com/MrTroble/TCUtility/wiki/Blockstates)
