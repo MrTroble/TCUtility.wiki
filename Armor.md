@@ -36,3 +36,12 @@ You will need one or more json files for this. Several entries can be made in on
     }
 }
 ```
+
+# Further
+In addition to the registration, you must now create
+* item model,
+* item textures,
+* armor textures and
+* language keys.
+
+Which are in the standard Minecraft resource pack format.
