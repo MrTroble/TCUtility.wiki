@@ -1,7 +1,14 @@
 # About TCUtility
 Welcome to the TCUtility wiki! [TCUtility](https://www.curseforge.com/minecraft/mc-mods/tcutility) is a mod which allows you to easily register new blocks via json files. No coding is required.
 
-The json files and resources can be easily loaded via the [Contentpack feature](). The system is structured like a standard [Minecraft resource pack](https://minecraft.wiki/w/Resource_pack).
+The json files and resources can be easily loaded via the Contentpack feature. To install the content pack, you have to put the .zip file in your Minecraft directory in the _"contentpacks/tcutility"_ directory.
+
+# Structure
+The Content pack is structured like a standard [Minecraft resource pack](https://minecraft.wiki/w/Resource_pack).
+
+In addition, in _"assets/tcutility"_ there are the folders:
+* "armordefinitions", to register [custom armor]()
+* "blockdefinitions", to register [custom blocks]()
 
 # Troubleshooting
 If you encounter any bugs or have any requests, feel free to open an [issue](https://github.com/MrTroble/TCUtility/issues). Alternatively on our [Discord](https://discord.gg/Um97SHnrYp). The mod is still a work in progress, so problems may occur. If you find a problem, let us know, as we don't know all the bugs either. Always make a backup of the world when updating.
