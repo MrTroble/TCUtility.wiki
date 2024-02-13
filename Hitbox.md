@@ -6,6 +6,7 @@ It affects the following [block types](https://github.com/MrTroble/TCUtility/wik
 * "cube_rot"
 * "cube_rot_all"
 * "hanging"
+* "garage"
 
 The other block types are not affected by this.
 
