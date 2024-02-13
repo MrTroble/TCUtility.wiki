@@ -12,12 +12,6 @@ You will need one or more json files for this. Several entries can be made in on
         "enchantability": "Int",
         "toughness": "Float",
         "slots": ["String..."]
-    },
-    "armorName2": {
-        "durability": "Int", 
-        "enchantability": "Int",
-        "toughness": "Float",
-        "slots": ["String..."]
     }
 }
 ```
