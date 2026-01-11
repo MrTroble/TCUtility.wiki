@@ -1,5 +1,5 @@
 # General
-With the block definitions it is possible to add your own blocks with properties. Therefor you need to add the _"blockdefinitions"_ folder. In "assets/tcutility/blockdefinition/".
+With the block definitions it is possible to add your own blocks with properties. Therefor you need to add the _"blockdefinitions"_ folder in "assets/tcutility/blockdefinitions/".
 
 You can add one or more json files for this. Several entries can be made in one json file or it can be structured in several files. This is up to you. The file(s) can be named as you wish.
 
