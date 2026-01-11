@@ -1,7 +1,7 @@
 # General
-With the block definitions it is possible to add your own blocks with properties. Therefor you need to add the _"blockdefinitions"_ folder.
+With the block definitions it is possible to add your own blocks with properties. Therefor you need to add the _"blockdefinitions"_ folder. In "assets/tcutility/blockdefinition/".
 
-You will need one or more json files for this. Several entries can be made in one json file or it can be structured in several files. This is up to you. The file(s) can be named as you wish.
+You can add one or more json files for this. Several entries can be made in one json file or it can be structured in several files. This is up to you. The file(s) can be named as you wish.
 
 # Layout
 ```json
@@ -10,11 +10,11 @@ You will need one or more json files for this. Several entries can be made in on
         "hardness": "Float",
         "material": "String",
         "soundtype": "String",
-        "opacity": "Int",
-        "lightValue": "Int",
+        "opacity": "Integer",
+        "lightValue": "Integer",
         "fullblock": "Boolean",
         "slipperness": "Float",
-        "hitbox": ["Int..."],
+        "hitbox": ["Integer..."],
         "states": ["String..."]
     }
 }
