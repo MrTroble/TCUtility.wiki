@@ -9,6 +9,12 @@
 * [Hitbox](https://github.com/MrTroble/TCUtility/wiki/Hitbox)
 * [Blockstates](https://github.com/MrTroble/TCUtility/wiki/Blockstates)
 
+# Item
+### [Creating Items](https://github.com/MrTroble/TCUtility/wiki/Items)
+
 # Armor
 ### [Creating Armor](https://github.com/MrTroble/TCUtility/wiki/Armor)
 * [Armor Slots](https://github.com/MrTroble/TCUtility/wiki/Armor-Slots)
+
+# Liquids
+### [Creating Liquids](https://github.com/MrTroble/TCUtility/wiki/Liquids)
