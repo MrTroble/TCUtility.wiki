@@ -49,6 +49,21 @@ You can add one or more json files for this. Several entries can be made in one 
 }
 ```
 
+blockstates
+```json
+{
+  "forge_marker": 1,
+  "variants": {
+    "fluid": {
+      "model": "forge:fluid",
+      "custom": {
+        "fluid": "milk"
+      }
+    }
+  }
+}
+```
+
 # Further
 In addition to the registration, you must now create
 * blockstates,
