@@ -9,6 +9,8 @@ The Content pack is structured like a standard [Minecraft resource pack](https:/
 In addition, in _"assets/tcutility"_ there are the folders:
 * _"armordefinitions"_, to register [custom armor](https://github.com/MrTroble/TCUtility/wiki/Armor)
 * _"blockdefinitions"_, to register [custom blocks](https://github.com/MrTroble/TCUtility/wiki/Blocks)
+* _"itemdefinitions"_, to register [custom items](https://github.com/MrTroble/TCUtility/wiki/Items)
+* _"fluiddefinitions"_, to register [custom liquids](https://github.com/MrTroble/TCUtility/wiki/Liquids)
 
 # Troubleshooting
 If you encounter any bugs or have any requests, feel free to open an [issue](https://github.com/MrTroble/TCUtility/issues). Alternatively on our [Discord](https://discord.gg/Um97SHnrYp). The mod is still a work in progress, so problems may occur. If you find a problem, let us know, as we don't know all the bugs either. Always make a backup of the world when updating.
