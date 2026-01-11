@@ -1,5 +1,5 @@
 # General
-With the armor definitions it is possible to add your own armor with stats. Therefor you need to add the _"armordefinitions"_ folder.
+With the armor definitions it is possible to add your own armor with stats. Therefor you need to add the _"armordefinitions"_ folder in "assets/tcutility/armordefinitions/".
 
 You will need one or more json files for this. Several entries can be made in one json file or it can be structured in several files. This is up to you. The file(s) can be named as you wish.
 
@@ -8,8 +8,8 @@ You will need one or more json files for this. Several entries can be made in on
 ```json
 {
     "armorName": {
-        "durability": "Int", 
-        "enchantability": "Int",
+        "durability": "Integer", 
+        "enchantability": "Integer",
         "toughness": "Float",
         "slots": ["String..."]
     }
