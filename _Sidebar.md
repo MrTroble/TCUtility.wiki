@@ -11,6 +11,7 @@
 
 # Item
 ### [Creating Items](https://github.com/MrTroble/TCUtility/wiki/Items)
+* [Effects](https://github.com/MrTroble/TCUtility/wiki/Fluid-Effects)
 
 # Armor
 ### [Creating Armor](https://github.com/MrTroble/TCUtility/wiki/Armor)
